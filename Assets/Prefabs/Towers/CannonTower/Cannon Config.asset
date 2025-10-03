@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 22d36f325f252244f85c2e59e7db1a3f, type: 3}
+  m_Name: Cannon Config
+  m_EditorClassIdentifier: 
+  Name: Cannon
+  MaxHP: 500
+  Damage: 30
+  Bullet: {fileID: -3257865791489055225, guid: 5cee75008435aee409afe532751066aa, type: 3}
+  FireRate: 5
+  Range: 35
+  MaxLevel: 10
+  PurchaseData: {fileID: 11400000, guid: 4c4d657c50254fe4f91c6d5ca54537d3, type: 2}
+  Icon: {fileID: 21300000, guid: 39e7d1fd7a275f44581624e85abbe170, type: 3}
